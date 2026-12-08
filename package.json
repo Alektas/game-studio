@@ -1,0 +1,9 @@
+{
+  "name": "game-studio",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.9",
+  "scripts": {
+    "new-game": "node tools/new-game.mjs"
+  }
+}

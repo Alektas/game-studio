@@ -1,0 +1,9 @@
+packages:
+  - kit
+  - games/*
+
+# Один набор библиотек на все игры: версия меняется здесь, а не в package.json игры.
+catalog:
+  typescript: ^7.0.2
+  vite: ^8.4.1
+  vitest: ^5.1.2

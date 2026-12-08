@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm gate)",
+      "Bash(pnpm sim)",
+      "Bash(pnpm sim *)",
+      "Bash(pnpm shot *)",
+      "Bash(pnpm checkpoint *)",
+      "Bash(pnpm done *)",
+      "Bash(pnpm rollback)",
+      "Bash(pnpm rollback --yes)",
+      "Bash(pnpm exec tsc *)",
+      "Bash(pnpm exec vitest *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ],
+    "deny": ["Bash(git push *)"],
+    "blockWritesOutsideWorkingDirectories": true
+  }
+}

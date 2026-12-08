@@ -1,0 +1,25 @@
+# Команды набора студии запускаются вне песочницы Codex без вопроса:
+# шлюз и снимки поднимают локальный сервер игры, а чекпойнт, сдача и откат пишут в .git.
+# Это те же команды, что разрешены в .claude/settings.json.
+
+prefix_rule(
+    pattern = ["pnpm", ["gate", "sim", "shot", "checkpoint", "done", "rollback"]],
+    decision = "allow",
+    justification = "Команды набора студии: шлюз, симуляция, снимки, чекпойнт, сдача и откат",
+    match = ["pnpm gate", "pnpm sim --runs 500", "pnpm shot \"?scene=gym-dash\"", "pnpm done \"текст\"", "pnpm rollback --yes"],
+    not_match = ["pnpm install", "pnpm exec rm -rf ."],
+)
+
+prefix_rule(
+    pattern = ["node", "tools/new-game.mjs"],
+    decision = "allow",
+    justification = "Создание игры из шаблона: ставит зависимости и прогоняет шлюз",
+    match = ["node tools/new-game.mjs night-drift \"Ночной дрифт\""],
+)
+
+prefix_rule(
+    pattern = ["git", "push"],
+    decision = "forbidden",
+    justification = "Публикация делается только по прямой просьбе человека, и запускает её сам человек",
+    match = ["git push", "git push origin main"],
+)

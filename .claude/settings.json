@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node tools/new-game.mjs *)",
+      "Bash(pnpm -C games/* gate)",
+      "Bash(pnpm -C games/* sim)",
+      "Bash(pnpm -C games/* sim *)",
+      "Bash(pnpm -C games/* shot *)",
+      "Bash(pnpm -C games/* checkpoint *)",
+      "Bash(pnpm -C games/* done *)",
+      "Bash(pnpm -C games/* rollback)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ],
+    "deny": ["Bash(git push *)"]
+  }
+}

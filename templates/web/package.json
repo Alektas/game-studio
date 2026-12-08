@@ -1,0 +1,20 @@
+{
+  "name": "@games/{{SLUG}}",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "gate": "studio gate",
+    "sim": "studio sim",
+    "shot": "studio shot",
+    "checkpoint": "studio checkpoint",
+    "done": "studio done",
+    "rollback": "studio rollback"
+  },
+  "devDependencies": {
+    "@studio/kit": "workspace:*",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  }
+}
